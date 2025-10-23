@@ -1,0 +1,147 @@
+#titulo{
+    background-image: url(https://img.freepik.com/fotos-gratis/vista-superior-dos-itens-essenciais-de-viagem-com-espaco-de-copia_23-2148434408.jpg?t=st=1758651488~exp=1758655088~hmac=ca98ff79ef699e6b4524091fce84fc6f250d0d2755e5c938ea6f819ac8f824db);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 400px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    color: white; 
+    text-shadow: 2px 2px 3px black;
+    margin: auto;
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#div2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    margin-top: 50px;
+
+}
+#container{
+    width: 200px;
+    height: 300px;
+    /* border: solid 2px; */
+    text-align: center;
+    background-image: url(https://wallpapers.com/images/hd/japanese-phone-mbnfi1f3j9jx3klr.jpg); 
+    background-size: 100% 100%;
+    margin: 100px auto;  
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    
+    
+    /* transição */
+    transition: all 0.5s ease-in-out;
+}
+#container:hover{
+    border-radius: 20px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1697730244459-aafec2c71f64?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bm9pdGUlMjBkYSUyMHRvcnJlJTIwZGUlMjB0JUMzJUIzcXVpb3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000);
+    background-size: 100% 100%;
+
+    /* animações de transição */
+    transform: scale(1.1);
+    box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+-webkit-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+-moz-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+
+    /* transform: rotatey(360deg); */
+
+    /* transform: translate(-100px, 100px); */
+}
+#container2{
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    background-image: url(https://i.pinimg.com/736x/aa/b6/c4/aab6c493b67ae951c20f94793a1a1db5.jpg); 
+    background-size: 100% 100%;
+    margin: 100px auto;  
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+#container2:hover{
+    border-radius: 20px;
+    background-image: url(https://applescoop.org/image/wallpapers/iphone/sunset-at-london-eye-england-london-england-sunrise-27-10-2024-1730077365-hd-wallpaper.jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+    box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -webkit-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -moz-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+}
+#container3{
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    background-image: url(https://s2.best-wallpaper.net/wallpaper/iphone/1901/Travel-to-Greece-ruins-palace_iphone_1242x2688.jpg); 
+    background-size: 100% 100%;
+    margin: 100px auto;  
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+#container3:hover{
+    border-radius: 20px;
+    background-image: url(https://wallpapers.com/images/hd/greece-pictures-zs20p7kq1tdpdsrc.jpg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+    box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -webkit-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -moz-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+}
+#container4{
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    background-image: url(https://i.pinimg.com/736x/d6/ad/f3/d6adf3182c01430981761a697033e8d4.jpg); 
+    background-size: 100% 100%;
+    margin: 100px auto;  
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+#container4:hover{
+    border-radius: 20px;
+    background-image: url(https://wallpaper.forfun.com/fetch/b1/b1b22905cda28e646ac09968fe8ba4cb.jpeg);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+    box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -webkit-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -moz-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+}
+#container5{
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    background-image: url(https://images.pexels.com/photos/30606175/pexels-photo-30606175.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500); 
+    background-size: 100% 100%;
+    margin: 100px auto;  
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+#container5:hover{
+    border-radius: 20px;
+    background-image: url(https://images.pexels.com/photos/2412603/pexels-photo-2412603.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
+    background-size: 100% 100%;
+    transform: scale(1.1);
+    box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -webkit-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+    -moz-box-shadow: -2px 2px 31px -16px rgba(0,0,0,0.75);
+}
